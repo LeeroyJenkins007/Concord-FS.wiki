@@ -1,0 +1,24 @@
+Welcome to the Concord-FS wiki!
+(Name is still up for discussion)
+
+Features: 
+- Record Telemetry and GPS data
+- Control modules on rocket
+- Store data by secure means
+- Handles task such as parachute and payload
+- Interact with the Ground Station
+
+Features for the future:
+- support for rocket vector stabilization
+
+Beagle-bone Black:
+- AM335x 1GHz ARM Cortex-A8
+- 512MB DDR3 RAM
+- NEON floating-point accelerator
+- 2x PRU 32-bit micro-controllers
+
+AltIMU-10 v5:
+- LSM6DS33 Gyro and accelerometer
+- LIS3MDL magnetometer
+- LPS25H digital barometer
+- I2C interface
