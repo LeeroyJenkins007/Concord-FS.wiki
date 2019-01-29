@@ -1,5 +1,5 @@
 Welcome to the Concord-FS wiki!
-(Name is still up for discussion)
+(Name is still up for discussion maybe Thunder and the GS should be Lightning)
 
 Features: 
 - Record Telemetry and GPS data
