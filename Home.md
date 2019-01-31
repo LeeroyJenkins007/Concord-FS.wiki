@@ -11,7 +11,7 @@ Features:
 Features for the future:
 - support for rocket vector stabilization
 
-Beagle-bone Black:
+Beagle-bone Black: 
 - AM335x 1GHz ARM Cortex-A8
 - 512MB DDR3 RAM
 - NEON floating-point accelerator
@@ -26,3 +26,9 @@ AltIMU-10 v5:
 Test-Bench rocket:
 - Wildman Darkstar Jr.
 - 2.1" tube diameter (thus hardware constriction)
+
+
+Links:
+- https://www.adafruit.com/product/1996?gclid=CjwKCAiAs8XiBRAGEiwAFyQ-eu1fLdqmuhzy06xt_11pdFCVTFyK3Nu68tReCIFbFcqntvGkvBCvPBoCtHIQAvD_BwE
+- https://www.pololu.com/product/2739
+- https://wildmanrocketry.com/collections/wildman-junior/products/darkstar-jr
