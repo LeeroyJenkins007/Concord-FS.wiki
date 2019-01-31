@@ -22,3 +22,7 @@ AltIMU-10 v5:
 - LIS3MDL magnetometer
 - LPS25H digital barometer
 - I2C interface
+
+Test-Bench rocket:
+- Wildman Darkstar Jr.
+- 2.1" tube diameter (thus hardware constriction)
